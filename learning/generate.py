@@ -84,10 +84,10 @@ def generate_text(prompt: str, max_new_tokens: int = 100, generated_tokens=0):
 
             # stop after the end of text token
             if next_token.item() == end_of_text_id:
-                break
-
-            # version live printing
-            print(tokenizer.decode(next_token[0].tolist()), end="")
+                pass  # temporarily disabled
+            else:
+                # version live printing
+                print(tokenizer.decode(next_token[0].tolist()), end="")
 
             # append token
             idx = torch.cat((idx, next_token), dim=1)
