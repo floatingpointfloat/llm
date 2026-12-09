@@ -11,7 +11,7 @@ import torch
 import time
 
 # settings for the generation
-max_new_tokens = 1000
+max_new_tokens = 1000000
 temperature = 0.8
 
 # select device
